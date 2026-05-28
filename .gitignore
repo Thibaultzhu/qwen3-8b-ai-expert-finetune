@@ -1,0 +1,21 @@
+# API Keys - DO NOT commit
+*.env
+.env
+
+# Large training data files (use sample_bailian.jsonl as reference)
+training_data/sft_ai_expert_20k*.jsonl
+training_data/generation_*.txt
+training_data/generation_*.json
+training_data/*.log
+training_data/finetune_job*.txt
+training_data/upload_result.txt
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
